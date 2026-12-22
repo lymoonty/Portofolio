@@ -1,9 +1,9 @@
 export const profile = {
   name: 'Nabila Putri Karni',
-  role: 'Informatics Student · Aspiring Web Developer',
+  role: 'Informatics Student · Aspiring Software Developer',
   location: 'Samarinda, Kalimantan Timur, Indonesia',
   email: 'bila7634@gmail.com',
-  phone: '0857-5031-6170',
+  instagram: 'https://www.instagram.com/na_bilapk',
   github: 'https://github.com/lymoonty',
   summary: 'Mahasiswi S1 Informatika Universitas Mulawarman semester 5 yang memiliki ketertarikan pada pengembangan perangkat lunak, aplikasi mobile, dan pengembangan web. Memiliki pengalaman mengerjakan berbagai proyek akademik menggunakan Flutter, Dart, PHP, Python, dan teknologi lainnya. Memahami dasar pengembangan aplikasi, pengelolaan database, serta pemrograman. Memiliki semangat belajar yang tinggi, teliti, bertanggung jawab, dan mampu bekerja sama dalam tim.'
 };

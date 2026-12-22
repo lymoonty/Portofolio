@@ -1,7 +1,7 @@
 import { useState } from 'react';
 import {
   UserRound, BriefcaseBusiness, FolderGit2, Code2, GraduationCap,
-  MapPin, Mail, Phone, Github, ArrowUpRight, Menu, X
+  MapPin, Mail, Instagram, Github, ArrowUpRight, Menu, X
 } from 'lucide-react';
 import { profile, projects, skillGroups } from './data';
 import SectionCard from './components/SectionCard';
@@ -10,7 +10,6 @@ import Stars from './components/Stars';
 import Effects from './components/Effects';
 import SideFriends from './components/SideFriends';
 
-// Semua gambar ada di public/images
 const img = (file) => `${import.meta.env.BASE_URL}images/${file}`;
 const images = {
   photo: img('foto_bingkai.jpg'),
@@ -22,14 +21,12 @@ const images = {
   sitting: img('cinna_duduk.webp')
 };
 
-// Ikon bulat tiap project
 const icons = {
   cherrybomb: img('icon_cherrybomb.webp'),
   karirmatch: img('icon_karirmatch.webp'),
   bunga: img('icon_bunga.webp')
 };
 
-// Screenshot project (nama kuncinya dipakai di data.js)
 const shots = {
   cherrybomb: img('ss_cherrybomb.webp'),
   karirmatch: img('ss_karirmatch.webp'),
@@ -46,7 +43,7 @@ const sections = [
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
-  const [ready, setReady] = useState(false); // true setelah splash selesai
+  const [ready, setReady] = useState(false);
 
   const goTo = (id) => {
     setMenuOpen(false);
@@ -87,7 +84,7 @@ function App() {
                 </span>
               ))}
             </h1>
-            <p>Mahasiswi Informatika Universitas Mulawarman yang suka membuat website dan aplikasi mobile.</p>
+            <p>Mahasiswi Informatika yang tertarik dengan dunia teknologi dan pengembangan perangkat lunak. Aku suka mengeksplorasi ide, mempelajari hal baru, dan mengubahnya menjadi karya digital melalui pengembangan web maupun aplikasi.</p>
             <div className="hero-actions">
               <button className="primary-btn" onClick={() => goTo('projects')}>Lihat project-ku</button>
               <a className="ghost-btn" href={profile.github} target="_blank" rel="noreferrer"><Github size={18} /> GitHub</a>
@@ -106,7 +103,7 @@ function App() {
         <div className="sheet">
           <section className="directory wrap">
             <img className="sticker flying" src={images.flying} alt="" />
-            <h2>Mau kenalan dari mana?</h2>
+            <h2>A Little About Me</h2>
             <div className="section-list">
               {sections.map(s => <SectionCard key={s.id} {...s} onClick={() => goTo(s.id)} />)}
             </div>
@@ -167,11 +164,11 @@ function App() {
 
           <section className="contact wrap" id="contact">
             <img className="sticker berry" src={images.berry} alt="" />
-            <h2>Makasih sudah mampir!</h2>
-            <p>Yuk ngobrol atau lihat karyaku.</p>
+            <h2>Terima kasih telah mengunjungi portofolio saya!</h2>
+            <p>Mari terhubung dan menciptakan sesuatu bersama!</p>
             <div className="contact-links">
               <a href={`mailto:${profile.email}`}><Mail size={18} /> {profile.email}</a>
-              <a href={`tel:${profile.phone.replaceAll('-', '')}`}><Phone size={18} /> {profile.phone}</a>
+              <a href={profile.instagram} target="_blank" rel="noreferrer"><Instagram size={18} /> instagram.com/na_bilapk</a>
               <a href={profile.github} target="_blank" rel="noreferrer"><Github size={18} /> github.com/lymoonty</a>
             </div>
           </section>
@@ -182,7 +179,6 @@ function App() {
   );
 }
 
-// Urutan pengalaman: terbaru di atas
 const order = (p) => p.title.startsWith('Klasifikasi') ? 0 : p.title.startsWith('CherryBomb') ? 1 : 2;
 
 function Tags({ items }) {
