@@ -14,7 +14,7 @@ export const projects = [
     period: 'Oktober 2026',
     category: 'Mobile Development',
     description: 'Aplikasi toko permen dengan Flutter dan Firebase: katalog, racik toples, keranjang, dan halaman admin. Proyek akhir kelompok mata kuliah Pemrograman Piranti Bergerak.',
-    points: ['Mengembangkan aplikasi mobile dengan Flutter dan Dart', 'Merancang antarmuka serta komponen aplikasi sesuai kebutuhan pengguna', 'Mengembangkan fitur toko permen sesuai kebutuhan proyek'],
+    points: ['Berkontribusi dalam pengembangan aplikasi toko permen berbasis Flutter dan Dart bersama tiga anggota tim', 'Mengembangkan fitur CRUD (Create, Read, Update, Delete) produk pada halaman admin', 'Membantu proses pengembangan dan penyesuaian kode serta komponen aplikasi', 'Berkolaborasi dengan anggota tim dalam mengintegrasikan dan menyempurnakan aplikasi'],
     stack: ['Flutter', 'Dart', 'Firebase', 'Provider'],
     shot: 'cherrybomb',
     link: 'https://github.com/ajivakuliah/PBB-Pengujian-Akhir'
@@ -24,7 +24,7 @@ export const projects = [
     period: 'Februari – Mei 2026',
     category: 'Web Development',
     description: 'Website rekomendasi jurusan dan karier dari tes kepribadian MBTI dan minat bakat RIASEC.',
-    points: ['Membuat registrasi, login, pengerjaan tes, dan penyimpanan hasil', 'Menyusun rekomendasi jurusan dan karier dari hasil tes', 'Membuat halaman admin untuk mengelola pengguna, pertanyaan, jurusan, dan karier'],
+    points: ['Berkontribusi dalam pengembangan tampilan landing page website KarirMatch', 'Membuat dn menyusun elemen antarmuka agar informasi website mudah dipahami pengguna', 'Mengimplementasikan desain halaman menggunakan teknologi web'],
     stack: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript', 'Bootstrap'],
     shot: 'karirmatch',
     link: 'https://github.com/ajivakuliah/KomasYoubrikmaihart'
@@ -34,7 +34,7 @@ export const projects = [
     period: 'Oktober – November 2026',
     category: 'Machine Learning',
     description: 'Website yang mengenali 5 jenis bunga dari foto (daisy, dandelion, mawar, bunga matahari, tulip) memakai model CNN buatan sendiri.',
-    points: ['Mengolah data: preprocessing, pembagian dataset, dan augmentasi gambar', 'Membangun model custom CNN untuk mengenali 5 kategori bunga'],
+    points: ['Mengembangkan sebagian besar kode program untuk model klasifikasi citra bunga menggunakan metode Convolutional Neural Network (CNN)', 'Melakukan pengolahan dan persiapan dataset gambar sebelum digunakan dalam proses pelatihan model', 'Berkolaborasi dalam pengumpulan, pemilahan, dan pemeriksaan gambar bunga berdasarkan lima kategori' , 'Bekerja sama dengan rekan tim dalam mengintegrasikan model klasifikasi dengan aplikasi'],
     stack: ['Python', 'Custom CNN', 'TensorFlow Lite', 'Flutter Web'],
     shot: 'bunga',
     link: 'https://github.com/ajivakuliah/PA-KB'
