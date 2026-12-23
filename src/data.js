@@ -24,7 +24,7 @@ export const projects = [
     period: 'Februari – Mei 2026',
     category: 'Web Development',
     description: 'Website rekomendasi jurusan dan karier dari tes kepribadian MBTI dan minat bakat RIASEC.',
-    points: ['Berkontribusi dalam pengembangan tampilan landing page website KarirMatch', 'Membuat dn menyusun elemen antarmuka agar informasi website mudah dipahami pengguna', 'Mengimplementasikan desain halaman menggunakan teknologi web'],
+    points: ['Berkontribusi dalam pengembangan tampilan landing page website KarirMatch', 'Membuat dan menyusun elemen antarmuka agar informasi website mudah dipahami pengguna', 'Mengimplementasikan desain halaman menggunakan teknologi web'],
     stack: ['PHP', 'MySQL', 'HTML', 'CSS', 'JavaScript', 'Bootstrap'],
     shot: 'karirmatch',
     link: 'https://github.com/ajivakuliah/KomasYoubrikmaihart'
