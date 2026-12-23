@@ -167,7 +167,7 @@ function App() {
             <h2>Terima kasih telah mengunjungi portofolio saya!</h2>
             <p>Mari terhubung dan menciptakan sesuatu bersama!</p>
             <div className="contact-links">
-              <a href={`mailto:${profile.email}`}><Mail size={18} /> {profile.email}</a>
+              <a href={`https://mail.google.com/mail/?view=cm&fs=1&to=${profile.email}`} target="_blank" rel="noreferrer" > {profile.email} </a>
               <a href={profile.instagram} target="_blank" rel="noreferrer"><Instagram size={18} /> instagram.com/na_bilapk</a>
               <a href={profile.github} target="_blank" rel="noreferrer"><Github size={18} /> github.com/lymoonty</a>
             </div>
