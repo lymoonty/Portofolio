@@ -11,7 +11,7 @@ export const profile = {
 export const projects = [
   {
     icon: 'cherrybomb',
-    ratio: 1400 / 706, // lebar / tinggi screenshot, supaya bingkainya pas
+    ratio: 1400 / 706,  
     title: 'CherryBomb — Aplikasi Toko Permen',
     period: 'Oktober 2026',
     category: 'Mobile Development',
@@ -20,7 +20,7 @@ export const projects = [
     stack: ['Flutter', 'Dart', 'Firebase', 'Provider'],
     context: 'Proyek akhir Pemrograman Piranti Bergerak, tim 4 orang',
     details: [
-      'CherryBomb adalah toko permen bertema kawaii dengan warna pink, krem, dan mint. Ada dua peran: pembeli dan admin, yang dibedakan dari email saat login.',
+      'CherryBomb adalah toko permen dengan warna pink, cream, dan mint. Ada dua peran: pembeli dan admin, yang dibedakan dari email saat login.',
       'Pembeli bisa mencari permen, menyimpan favorit, meracik toples, lalu checkout dengan alamat dan pilihan pengiriman. Admin mengelola produk, memproses pesanan, dan memantau penjualan lewat dashboard.',
       'Data disimpan di Cloud Firestore dan tampil secara real-time. Saat checkout, stok diperiksa dan dikurangi dalam satu transaksi supaya tidak bisa minus.'
     ],
@@ -43,7 +43,7 @@ export const projects = [
   },
   {
     icon: 'karirmatch',
-    ratio: 1400 / 804, // lebar / tinggi screenshot, supaya bingkainya pas
+    ratio: 1400 / 804, 
     title: 'KarirMatch — Website Rekomendasi Jurusan dan Karier',
     period: 'Februari – Mei 2026',
     category: 'Web Development',
@@ -73,7 +73,7 @@ export const projects = [
   },
   {
     icon: 'bunga',
-    ratio: 960 / 961, // lebar / tinggi screenshot, supaya bingkainya pas
+    ratio: 960 / 961,
     title: 'Klasifikasi Citra Bunga — Machine Learning',
     period: 'Oktober – November 2026',
     category: 'Machine Learning',
