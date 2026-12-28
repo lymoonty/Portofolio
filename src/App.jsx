@@ -9,6 +9,9 @@ import Splash from './components/Splash';
 import Stars from './components/Stars';
 import Effects from './components/Effects';
 import SideFriends from './components/SideFriends';
+import Gallery from './components/Gallery';
+import ProjectModal from './components/ProjectModal';
+import Tags from './components/Tags';
 
 const img = (file) => `${import.meta.env.BASE_URL}images/${file}`;
 const images = {
@@ -27,16 +30,10 @@ const icons = {
   bunga: img('icon_bunga.webp')
 };
 
-const shots = {
-  cherrybomb: img('ss_cherrybomb.webp'),
-  karirmatch: img('ss_karirmatch.webp'),
-  bunga: img('ss_bunga.webp')
-};
-
 const sections = [
   { id: 'about', title: 'About Me', subtitle: 'Semua tentang aku', icon: UserRound, tone: 'sky' },
-  { id: 'experience', title: 'Experience', subtitle: 'Bagaimana pengalamanku?', icon: BriefcaseBusiness, tone: 'mint' },
   { id: 'projects', title: 'Projects', subtitle: 'Project apa saja yang pernah dibuat?', icon: FolderGit2, tone: 'butter' },
+  { id: 'experience', title: 'Experience', subtitle: 'Bagaimana pengalamanku?', icon: BriefcaseBusiness, tone: 'mint' },
   { id: 'skills', title: 'Skills & Tech Stack', subtitle: 'Apa saja tech stack yang dikuasai?', icon: Code2, tone: 'lilac' },
   { id: 'education', title: 'Education', subtitle: 'Cerita tentang pendidikanku', icon: GraduationCap, tone: 'blush' }
 ];
@@ -44,6 +41,7 @@ const sections = [
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [ready, setReady] = useState(false);
+  const [detail, setDetail] = useState(null); // project yang detailnya sedang dibuka
 
   const goTo = (id) => {
     setMenuOpen(false);
@@ -114,6 +112,25 @@ function App() {
             <div className="card"><p>{profile.summary}</p></div>
           </section>
 
+          <section className="content wrap" id="projects">
+            <h2>Projects</h2>
+            <div className="project-grid">
+              {projects.map(p => (
+                <article className="card project" key={p.title}>
+                  <Gallery images={p.images} ratio={p.ratio} onOpen={(start) => setDetail({ project: p, start })} />
+                  <img className="project-mark" src={icons[p.icon]} alt="" />
+                  <h3>{p.title}</h3>
+                  <p>{p.description}</p>
+                  <Tags items={p.stack} />
+                  <div className="project-actions">
+                    <button className="project-link" onClick={() => setDetail({ project: p, start: 0 })}>Lihat detail</button>
+                    {p.link && <a className="project-link" href={p.link} target="_blank" rel="noreferrer">Lihat repository <ArrowUpRight size={16} /></a>}
+                  </div>
+                </article>
+              ))}
+            </div>
+          </section>
+
           <section className="content wrap" id="experience">
             <h2>Experience</h2>
             <p className="intro">Pengalaman dari proyek akademik.</p>
@@ -126,22 +143,6 @@ function App() {
                 </li>
               ))}
             </ol>
-          </section>
-
-          <section className="content wrap" id="projects">
-            <h2>Projects</h2>
-            <div className="project-grid">
-              {projects.map(p => (
-                <article className="card project" key={p.title}>
-                  <img className="project-shot" src={shots[p.shot]} alt={`Screenshot ${p.title}`} />
-                  <img className="project-mark" src={icons[p.shot]} alt="" />
-                  <h3>{p.title}</h3>
-                  <p>{p.description}</p>
-                  <Tags items={p.stack} />
-                  {p.link && <a className="project-link" href={p.link} target="_blank" rel="noreferrer">Lihat repository <ArrowUpRight size={16} /></a>}
-                </article>
-              ))}
-            </div>
           </section>
 
           <section className="content wrap" id="skills">
@@ -174,15 +175,12 @@ function App() {
           </section>
         </div>
       </main>
+      {detail && <ProjectModal {...detail} onClose={() => setDetail(null)} />}
       <footer>© {new Date().getFullYear()} {profile.name}</footer>
     </>
   );
 }
 
 const order = (p) => p.title.startsWith('Klasifikasi') ? 0 : p.title.startsWith('CherryBomb') ? 1 : 2;
-
-function Tags({ items }) {
-  return <ul className="tags">{items.map(t => <li key={t}>{t}</li>)}</ul>;
-}
 
 export default App;

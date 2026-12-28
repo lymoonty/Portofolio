@@ -9,7 +9,7 @@ const REVEAL = [
   ['.tags li', 'bounce'],
   ['.timeline li li', 'side'],
   ['.project', 'rise'],
-  ['.project-shot', 'pop'],
+  ['.project .gallery', 'pop'],
   ['.project-mark', 'spin'],
   ['.contact-links a', 'bounce']
 ];
