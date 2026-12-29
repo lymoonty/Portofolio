@@ -1,7 +1,6 @@
 import { useEffect, useState } from 'react';
 import Stars from './Stars';
 
-// Layar pembuka. Ubah DURASI (milidetik) kalau mau lebih lama atau lebih cepat.
 const DURASI = 2800;
 
 export default function Splash({ image, onDone }) {
