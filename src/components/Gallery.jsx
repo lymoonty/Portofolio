@@ -1,13 +1,10 @@
 import { useEffect, useRef, useState } from 'react';
 import { ChevronLeft, ChevronRight } from 'lucide-react';
 
-// Deretan screenshot yang bisa digeser (swipe, scroll, atau tombol panah).
 export default function Gallery({ images, ratio, start = 0, onOpen }) {
   const track = useRef(null);
   const [index, setIndex] = useState(start);
 
-  // saat pertama tampil, langsung loncat ke gambar yang tadi diklik
-  // (ditunda satu frame karena lebar jendela detail belum ada saat baru dipasang)
   useEffect(() => {
     const frame = requestAnimationFrame(() => {
       track.current.scrollTo({ left: start * track.current.clientWidth, behavior: 'instant' });

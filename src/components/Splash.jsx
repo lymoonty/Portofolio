@@ -4,7 +4,7 @@ import Stars from './Stars';
 const DURASI = 2800;
 
 export default function Splash({ image, onDone }) {
-  const [phase, setPhase] = useState('show'); // show -> leave -> gone
+  const [phase, setPhase] = useState('show'); 
 
   useEffect(() => {
     if (phase !== 'show') onDone();

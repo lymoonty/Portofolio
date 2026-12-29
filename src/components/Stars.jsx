@@ -1,4 +1,3 @@
-// Bintang berkelap-kelip. Posisinya dihitung dari nomor urut supaya tetap sama tiap render.
 export default function Stars({ count }) {
   return (
     <span className="stars" aria-hidden="true">
