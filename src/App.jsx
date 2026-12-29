@@ -16,7 +16,7 @@ import Tags from './components/Tags';
 const img = (file) => `${import.meta.env.BASE_URL}images/${file}`;
 const images = {
   photo: img('foto_bingkai.jpg'),
-  frame: img('bingkai.webp'),
+  frame: img('bingkai.png'),
   flying: img('cinna_terbang.webp'),
   berry: img('cinna_stroberi.webp'),
   happy: img('cinna_senang.webp'),
