@@ -101,7 +101,7 @@ function App() {
         <div className="sheet">
           <section className="directory wrap">
             <img className="sticker flying" src={images.flying} alt="" />
-            <h2>A Little About Me</h2>
+            <h2>Semua Tentang Saya</h2>
             <div className="section-list">
               {sections.map(s => <SectionCard key={s.id} {...s} onClick={() => goTo(s.id)} />)}
             </div>

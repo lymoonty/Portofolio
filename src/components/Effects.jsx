@@ -1,6 +1,5 @@
 import { useEffect, useState } from 'react';
 
-// Elemen yang muncul saat digulir, beserta gaya animasinya.
 const REVEAL = [
   ['.content h2, .directory h2, .contact h2', 'pop'],
   ['.section-card', 'side'],
@@ -18,7 +17,6 @@ const calm = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
 export default function Effects({ mascot, toTop }) {
   const [progress, setProgress] = useState(0);
 
-  // muncul saat digulir
   useEffect(() => {
     if (calm()) return;
     const observer = new IntersectionObserver((entries) => {
@@ -54,7 +52,6 @@ export default function Effects({ mascot, toTop }) {
     };
   }, []);
 
-  // percikan bintang saat diklik atau disentuh
   useEffect(() => {
     const burst = (e) => {
       if (calm()) return;

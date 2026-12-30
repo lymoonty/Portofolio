@@ -1,9 +1,8 @@
 import { useEffect, useState } from 'react';
 import Stars from './Stars';
 
-// Cinnamoroll di sisi kiri-kanan dan yang jalan-jalan di bawah (hanya di layar lebar).
 export default function SideFriends({ left, right, walker }) {
-  const [show, setShow] = useState(false); // muncul setelah bagian atas terlewati
+  const [show, setShow] = useState(false); 
 
   useEffect(() => {
     const onScroll = () => setShow(window.scrollY > window.innerHeight * 0.45);
