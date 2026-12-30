@@ -34,7 +34,7 @@ const sections = [
   { id: 'tentang', title: 'Tentang', subtitle: 'Semua tentang aku', icon: UserRound, tone: 'sky' },
   { id: 'proyek', title: 'Proyek', subtitle: 'Proyek apa saja yang pernah dibuat?', icon: FolderGit2, tone: 'butter' },
   { id: 'pengalaman', title: 'Pengalaman', subtitle: 'Bagaimana pengalamanku?', icon: BriefcaseBusiness, tone: 'mint' },
-  { id: 'keahlian', title: 'Keahlian dan Tekhnologi', subtitle: 'Apa saja teknologi yang dikuasai?', icon: Code2, tone: 'lilac' },
+  { id: 'keahlian', title: 'Keahlian & Tekhnologi', subtitle: 'Apa saja teknologi yang dikuasai?', icon: Code2, tone: 'lilac' },
   { id: 'pendidikan', title: 'Pendidikan', subtitle: 'Cerita tentang pendidikanku', icon: GraduationCap, tone: 'blush' }
 ];
 
