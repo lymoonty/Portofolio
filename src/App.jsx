@@ -84,7 +84,7 @@ function App() {
             </h1>
             <p>Mahasiswi Informatika yang tertarik dengan dunia teknologi dan pengembangan perangkat lunak. Aku suka mengeksplorasi ide, mempelajari hal baru, dan mengubahnya menjadi karya digital melalui pengembangan web maupun aplikasi.</p>
             <div className="hero-actions">
-              <button className="primary-btn" onClick={() => goTo('projects')}>Lihat project-ku</button>
+              <button className="primary-btn" onClick={() => goTo('proyek')}>Lihat project-ku</button>
               <a className="ghost-btn" href={profile.github} target="_blank" rel="noreferrer"><Github size={18} /> GitHub</a>
             </div>
             <p className="hero-location"><MapPin size={16} /> {profile.location}</p>
