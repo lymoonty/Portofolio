@@ -1,6 +1,6 @@
 export const profile = {
   name: 'Nabila Putri Karni',
-  role: 'Informatics Student · Aspiring Software Developer',
+  role: 'Mahasiswi Informatika · Pengembang Perangkat Lunak',
   location: 'Samarinda, Kalimantan Timur, Indonesia',
   email: 'bila7634@gmail.com',
   instagram: 'https://www.instagram.com/na_bilapk',
@@ -102,5 +102,5 @@ export const skillGroups = [
   { title: 'Web & Mobile', items: ['Flutter', 'Bootstrap', 'Pengembangan Antarmuka Aplikasi'] },
   { title: 'Database & Tools', items: ['MySQL', 'SQLite', 'Firebase', 'Visual Studio Code', 'Android Studio', 'Git', 'GitHub'] },
   { title: 'Data & Machine Learning', items: ['Preprocessing', 'Klasifikasi Citra', 'CNN', 'TensorFlow Lite'] },
-  { title: 'Personal & Bahasa', items: ['Problem Solving', 'Berpikir Analitis', 'Kerja Sama Tim', 'Adaptasi', 'Ketelitian', 'Indonesia (Native)', 'Inggris (Menengah)'] }
+  { title: 'Personal & Bahasa', items: ['Analisis dan Pemecahan Masalah', 'Kerja Sama Tim', 'Adaptasi', 'Ketelitian', 'Indonesia (Native)', 'Inggris (Menengah)'] }
 ];

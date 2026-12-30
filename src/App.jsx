@@ -31,17 +31,17 @@ const icons = {
 };
 
 const sections = [
-  { id: 'about', title: 'About Me', subtitle: 'Semua tentang aku', icon: UserRound, tone: 'sky' },
-  { id: 'projects', title: 'Projects', subtitle: 'Project apa saja yang pernah dibuat?', icon: FolderGit2, tone: 'butter' },
-  { id: 'experience', title: 'Experience', subtitle: 'Bagaimana pengalamanku?', icon: BriefcaseBusiness, tone: 'mint' },
-  { id: 'skills', title: 'Skills & Tech Stack', subtitle: 'Apa saja tech stack yang dikuasai?', icon: Code2, tone: 'lilac' },
-  { id: 'education', title: 'Education', subtitle: 'Cerita tentang pendidikanku', icon: GraduationCap, tone: 'blush' }
+  { id: 'tentang', title: 'Tentang Aku', subtitle: 'Semua tentang aku', icon: UserRound, tone: 'sky' },
+  { id: 'proyek', title: 'Proyek', subtitle: 'Proyek apa saja yang pernah dibuat?', icon: FolderGit2, tone: 'butter' },
+  { id: 'pengalaman', title: 'Pengalaman', subtitle: 'Bagaimana pengalamanku?', icon: BriefcaseBusiness, tone: 'mint' },
+  { id: 'keahlian', title: 'Keahlian dan Tekhnologi', subtitle: 'Apa saja teknologi yang dikuasai?', icon: Code2, tone: 'lilac' },
+  { id: 'pendidikan', title: 'Pendidikan', subtitle: 'Cerita tentang pendidikanku', icon: GraduationCap, tone: 'blush' }
 ];
 
 function App() {
   const [menuOpen, setMenuOpen] = useState(false);
   const [ready, setReady] = useState(false);
-  const [detail, setDetail] = useState(null); // project yang detailnya sedang dibuka
+  const [detail, setDetail] = useState(null);
 
   const goTo = (id) => {
     setMenuOpen(false);
@@ -59,7 +59,7 @@ function App() {
       />
       <header className="topbar">
         <div className="wrap">
-          <button className="brand" onClick={() => window.scrollTo({ top: 0 })}>Nabila's Portfolio</button>
+          <button className="brand" onClick={() => window.scrollTo({ top: 0 })}>Portofolio Nabila</button>
           <button className="mobile-menu" onClick={() => setMenuOpen(!menuOpen)} aria-label="Buka menu" aria-expanded={menuOpen}>
             {menuOpen ? <X /> : <Menu />}
           </button>

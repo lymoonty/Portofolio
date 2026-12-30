@@ -3,12 +3,10 @@ import { ArrowUpRight, CalendarDays, X } from 'lucide-react';
 import Gallery from './Gallery';
 import Tags from './Tags';
 
-// Jendela detail project. Tutup lewat tombol X, tombol Esc, atau klik area gelap.
 export default function ProjectModal({ project, start, onClose }) {
   const dialog = useRef(null);
   const [closing, setClosing] = useState(false);
 
-  // mainkan animasi tutup dulu, baru jendelanya benar-benar ditutup
   const close = () => setClosing(true);
   useEffect(() => {
     if (!closing) return;
