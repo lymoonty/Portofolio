@@ -107,13 +107,13 @@ function App() {
             </div>
           </section>
 
-          <section className="content wrap" id="about">
-            <h2>About me</h2>
+          <section className="content wrap" id="tentang">
+            <h2>Tentang Saya</h2>
             <div className="card"><p>{profile.summary}</p></div>
           </section>
 
-          <section className="content wrap" id="projects">
-            <h2>Projects</h2>
+          <section className="content wrap" id="proyek">
+            <h2>Proyek</h2>
             <div className="project-grid">
               {projects.map(p => (
                 <article className="card project" key={p.title}>
@@ -131,8 +131,8 @@ function App() {
             </div>
           </section>
 
-          <section className="content wrap" id="experience">
-            <h2>Experience</h2>
+          <section className="content wrap" id="pengalaman">
+            <h2>Pengalaman</h2>
             <p className="intro">Pengalaman dari proyek akademik.</p>
             <ol className="timeline">
               {[...projects].sort((a, b) => order(a) - order(b)).map(p => (
@@ -145,8 +145,8 @@ function App() {
             </ol>
           </section>
 
-          <section className="content wrap" id="skills">
-            <h2>Skills & tech stack</h2>
+          <section className="content wrap" id="keahlian">
+            <h2>Keahlian & Teknologi</h2>
             <div className="card">
               {skillGroups.map(g => (
                 <div className="skill-row" key={g.title}><h3>{g.title}</h3><Tags items={g.items} /></div>
@@ -154,8 +154,8 @@ function App() {
             </div>
           </section>
 
-          <section className="content wrap" id="education">
-            <h2>Education</h2>
+          <section className="content wrap" id="pendidikan">
+            <h2>Pendidikan</h2>
             <div className="card">
               <span className="date">Juli 2024 – Juni 2028</span>
               <h3>Universitas Mulawarman</h3>
