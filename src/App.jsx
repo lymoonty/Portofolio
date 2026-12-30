@@ -31,7 +31,7 @@ const icons = {
 };
 
 const sections = [
-  { id: 'tentang', title: 'Tentang Aku', subtitle: 'Semua tentang aku', icon: UserRound, tone: 'sky' },
+  { id: 'tentang', title: 'Tentang', subtitle: 'Semua tentang aku', icon: UserRound, tone: 'sky' },
   { id: 'proyek', title: 'Proyek', subtitle: 'Proyek apa saja yang pernah dibuat?', icon: FolderGit2, tone: 'butter' },
   { id: 'pengalaman', title: 'Pengalaman', subtitle: 'Bagaimana pengalamanku?', icon: BriefcaseBusiness, tone: 'mint' },
   { id: 'keahlian', title: 'Keahlian dan Tekhnologi', subtitle: 'Apa saja teknologi yang dikuasai?', icon: Code2, tone: 'lilac' },

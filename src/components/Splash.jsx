@@ -23,7 +23,7 @@ export default function Splash({ image, onDone }) {
     <button className={`splash ${phase}`} onClick={() => setPhase('leave')} aria-label="Lewati layar pembuka">
       <Stars count={28} />
       <span className="splash-flyer"><img src={image} alt="" /></span>
-      <span className="splash-title">Nabila's Portfolio</span>
+      <span className="splash-title">Portofolio Nabila</span>
       <span className="splash-dots"><i /><i /><i /></span>
     </button>
   );
